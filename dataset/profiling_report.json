@@ -1,0 +1,951 @@
+{
+  "total_rows": 3668967,
+  "total_files": 12,
+  "per_file": [
+    {
+      "file": "wfp_food_prices_global_2015.csv",
+      "rows": 131417,
+      "cols": 17,
+      "columns": [
+        "countryiso3",
+        "date",
+        "admin1",
+        "admin2",
+        "market",
+        "market_id",
+        "latitude",
+        "longitude",
+        "category",
+        "commodity",
+        "commodity_id",
+        "unit",
+        "priceflag",
+        "pricetype",
+        "currency",
+        "price",
+        "usdprice"
+      ],
+      "countries": 93,
+      "min_date": "2015-01-15",
+      "max_date": "2015-12-15",
+      "null_counts": {
+        "admin1": 2696,
+        "admin2": 2696,
+        "latitude": 2696,
+        "longitude": 2696,
+        "usdprice": 182
+      }
+    },
+    {
+      "file": "wfp_food_prices_global_2016.csv",
+      "rows": 149775,
+      "cols": 17,
+      "columns": [
+        "countryiso3",
+        "date",
+        "admin1",
+        "admin2",
+        "market",
+        "market_id",
+        "latitude",
+        "longitude",
+        "category",
+        "commodity",
+        "commodity_id",
+        "unit",
+        "priceflag",
+        "pricetype",
+        "currency",
+        "price",
+        "usdprice"
+      ],
+      "countries": 93,
+      "min_date": "2016-01-15",
+      "max_date": "2016-12-15",
+      "null_counts": {
+        "admin1": 2730,
+        "admin2": 2730,
+        "latitude": 2730,
+        "longitude": 2730,
+        "usdprice": 172
+      }
+    },
+    {
+      "file": "wfp_food_prices_global_2017.csv",
+      "rows": 164613,
+      "cols": 17,
+      "columns": [
+        "countryiso3",
+        "date",
+        "admin1",
+        "admin2",
+        "market",
+        "market_id",
+        "latitude",
+        "longitude",
+        "category",
+        "commodity",
+        "commodity_id",
+        "unit",
+        "priceflag",
+        "pricetype",
+        "currency",
+        "price",
+        "usdprice"
+      ],
+      "countries": 91,
+      "min_date": "2017-01-15",
+      "max_date": "2017-12-15",
+      "null_counts": {
+        "admin1": 2334,
+        "admin2": 2334,
+        "latitude": 2334,
+        "longitude": 2334,
+        "usdprice": 346
+      }
+    },
+    {
+      "file": "wfp_food_prices_global_2018.csv",
+      "rows": 178674,
+      "cols": 17,
+      "columns": [
+        "countryiso3",
+        "date",
+        "admin1",
+        "admin2",
+        "market",
+        "market_id",
+        "latitude",
+        "longitude",
+        "category",
+        "commodity",
+        "commodity_id",
+        "unit",
+        "priceflag",
+        "pricetype",
+        "currency",
+        "price",
+        "usdprice"
+      ],
+      "countries": 91,
+      "min_date": "2018-01-15",
+      "max_date": "2018-12-15",
+      "null_counts": {
+        "admin1": 2372,
+        "admin2": 2372,
+        "latitude": 2372,
+        "longitude": 2372
+      }
+    },
+    {
+      "file": "wfp_food_prices_global_2019.csv",
+      "rows": 210304,
+      "cols": 17,
+      "columns": [
+        "countryiso3",
+        "date",
+        "admin1",
+        "admin2",
+        "market",
+        "market_id",
+        "latitude",
+        "longitude",
+        "category",
+        "commodity",
+        "commodity_id",
+        "unit",
+        "priceflag",
+        "pricetype",
+        "currency",
+        "price",
+        "usdprice"
+      ],
+      "countries": 89,
+      "min_date": "2019-01-15",
+      "max_date": "2019-12-15",
+      "null_counts": {
+        "admin1": 1839,
+        "admin2": 1839,
+        "latitude": 1839,
+        "longitude": 1839
+      }
+    },
+    {
+      "file": "wfp_food_prices_global_2020.csv",
+      "rows": 424766,
+      "cols": 17,
+      "columns": [
+        "countryiso3",
+        "date",
+        "admin1",
+        "admin2",
+        "market",
+        "market_id",
+        "latitude",
+        "longitude",
+        "category",
+        "commodity",
+        "commodity_id",
+        "unit",
+        "priceflag",
+        "pricetype",
+        "currency",
+        "price",
+        "usdprice"
+      ],
+      "countries": 89,
+      "min_date": "2020-01-15",
+      "max_date": "2020-12-15",
+      "null_counts": {
+        "admin1": 1168,
+        "admin2": 1168,
+        "latitude": 1168,
+        "longitude": 1168,
+        "usdprice": 293
+      }
+    },
+    {
+      "file": "wfp_food_prices_global_2021.csv",
+      "rows": 494805,
+      "cols": 17,
+      "columns": [
+        "countryiso3",
+        "date",
+        "admin1",
+        "admin2",
+        "market",
+        "market_id",
+        "latitude",
+        "longitude",
+        "category",
+        "commodity",
+        "commodity_id",
+        "unit",
+        "priceflag",
+        "pricetype",
+        "currency",
+        "price",
+        "usdprice"
+      ],
+      "countries": 85,
+      "min_date": "2021-01-15",
+      "max_date": "2021-12-15",
+      "null_counts": {
+        "admin1": 1095,
+        "admin2": 1095,
+        "latitude": 1095,
+        "longitude": 1095,
+        "usdprice": 432
+      }
+    },
+    {
+      "file": "wfp_food_prices_global_2022.csv",
+      "rows": 488649,
+      "cols": 17,
+      "columns": [
+        "countryiso3",
+        "date",
+        "admin1",
+        "admin2",
+        "market",
+        "market_id",
+        "latitude",
+        "longitude",
+        "category",
+        "commodity",
+        "commodity_id",
+        "unit",
+        "priceflag",
+        "pricetype",
+        "currency",
+        "price",
+        "usdprice"
+      ],
+      "countries": 87,
+      "min_date": "2022-01-15",
+      "max_date": "2022-12-15",
+      "null_counts": {
+        "admin1": 680,
+        "admin2": 680,
+        "latitude": 680,
+        "longitude": 680,
+        "usdprice": 492
+      }
+    },
+    {
+      "file": "wfp_food_prices_global_2023.csv",
+      "rows": 484110,
+      "cols": 17,
+      "columns": [
+        "countryiso3",
+        "date",
+        "admin1",
+        "admin2",
+        "market",
+        "market_id",
+        "latitude",
+        "longitude",
+        "category",
+        "commodity",
+        "commodity_id",
+        "unit",
+        "priceflag",
+        "pricetype",
+        "currency",
+        "price",
+        "usdprice"
+      ],
+      "countries": 72,
+      "min_date": "2023-01-15",
+      "max_date": "2023-12-15",
+      "null_counts": {
+        "admin1": 222,
+        "admin2": 222,
+        "latitude": 222,
+        "longitude": 222,
+        "usdprice": 733
+      }
+    },
+    {
+      "file": "wfp_food_prices_global_2024.csv",
+      "rows": 437038,
+      "cols": 17,
+      "columns": [
+        "countryiso3",
+        "date",
+        "admin1",
+        "admin2",
+        "market",
+        "market_id",
+        "latitude",
+        "longitude",
+        "category",
+        "commodity",
+        "commodity_id",
+        "unit",
+        "priceflag",
+        "pricetype",
+        "currency",
+        "price",
+        "usdprice"
+      ],
+      "countries": 71,
+      "min_date": "2024-01-15",
+      "max_date": "2024-12-15",
+      "null_counts": {
+        "admin1": 181,
+        "admin2": 181,
+        "latitude": 181,
+        "longitude": 181,
+        "usdprice": 1005
+      }
+    },
+    {
+      "file": "wfp_food_prices_global_2025.csv",
+      "rows": 419527,
+      "cols": 17,
+      "columns": [
+        "countryiso3",
+        "date",
+        "admin1",
+        "admin2",
+        "market",
+        "market_id",
+        "latitude",
+        "longitude",
+        "category",
+        "commodity",
+        "commodity_id",
+        "unit",
+        "priceflag",
+        "pricetype",
+        "currency",
+        "price",
+        "usdprice"
+      ],
+      "countries": 72,
+      "min_date": "2025-01-15",
+      "max_date": "2025-12-15",
+      "null_counts": {
+        "admin1": 192,
+        "admin2": 192,
+        "latitude": 192,
+        "longitude": 192,
+        "usdprice": 1420
+      }
+    },
+    {
+      "file": "wfp_food_prices_global_2026.csv",
+      "rows": 85289,
+      "cols": 17,
+      "columns": [
+        "countryiso3",
+        "date",
+        "admin1",
+        "admin2",
+        "market",
+        "market_id",
+        "latitude",
+        "longitude",
+        "category",
+        "commodity",
+        "commodity_id",
+        "unit",
+        "priceflag",
+        "pricetype",
+        "currency",
+        "price",
+        "usdprice"
+      ],
+      "countries": 60,
+      "min_date": "2026-01-15",
+      "max_date": "2026-12-15",
+      "null_counts": {
+        "admin1": 29,
+        "admin2": 29,
+        "latitude": 29,
+        "longitude": 29,
+        "usdprice": 340
+      }
+    }
+  ],
+  "missing_summary": {
+    "countryiso3": {
+      "null_count": 0,
+      "null_pct": 0.0,
+      "nunique": 96,
+      "dtype": "str"
+    },
+    "date": {
+      "null_count": 0,
+      "null_pct": 0.0,
+      "nunique": 138,
+      "dtype": "str"
+    },
+    "admin1": {
+      "null_count": 15538,
+      "null_pct": 0.4235,
+      "nunique": 912,
+      "dtype": "str"
+    },
+    "admin2": {
+      "null_count": 15538,
+      "null_pct": 0.4235,
+      "nunique": 2473,
+      "dtype": "str"
+    },
+    "market": {
+      "null_count": 0,
+      "null_pct": 0.0,
+      "nunique": 4603,
+      "dtype": "str"
+    },
+    "market_id": {
+      "null_count": 0,
+      "null_pct": 0.0,
+      "nunique": 4629,
+      "dtype": "int64"
+    },
+    "latitude": {
+      "null_count": 15538,
+      "null_pct": 0.4235,
+      "nunique": 3027,
+      "dtype": "float64"
+    },
+    "longitude": {
+      "null_count": 15538,
+      "null_pct": 0.4235,
+      "nunique": 3245,
+      "dtype": "float64"
+    },
+    "category": {
+      "null_count": 0,
+      "null_pct": 0.0,
+      "nunique": 8,
+      "dtype": "str"
+    },
+    "commodity": {
+      "null_count": 0,
+      "null_pct": 0.0,
+      "nunique": 872,
+      "dtype": "str"
+    },
+    "commodity_id": {
+      "null_count": 0,
+      "null_pct": 0.0,
+      "nunique": 872,
+      "dtype": "int64"
+    },
+    "unit": {
+      "null_count": 0,
+      "null_pct": 0.0,
+      "nunique": 170,
+      "dtype": "str"
+    },
+    "priceflag": {
+      "null_count": 0,
+      "null_pct": 0.0,
+      "nunique": 3,
+      "dtype": "str"
+    },
+    "pricetype": {
+      "null_count": 0,
+      "null_pct": 0.0,
+      "nunique": 2,
+      "dtype": "str"
+    },
+    "currency": {
+      "null_count": 0,
+      "null_pct": 0.0,
+      "nunique": 83,
+      "dtype": "str"
+    },
+    "price": {
+      "null_count": 0,
+      "null_pct": 0.0,
+      "nunique": 319059,
+      "dtype": "float64"
+    },
+    "usdprice": {
+      "null_count": 5415,
+      "null_pct": 0.1476,
+      "nunique": 30263,
+      "dtype": "float64"
+    }
+  },
+  "duplicates": {
+    "exact_row_duplicates": 0,
+    "composite_key_duplicates": 0,
+    "composite_key_with_currency_duplicates": 0
+  },
+  "validity": {
+    "invalid_dates": 0,
+    "invalid_price_nonnum": 0,
+    "invalid_usd_nonnum": 0,
+    "zero_price": 0,
+    "neg_price": 0,
+    "non_pos_price": 0,
+    "zero_usd": 0,
+    "neg_usd": 0,
+    "non_pos_usd": 0,
+    "bad_lat": 0,
+    "bad_lon": 0,
+    "zero_coords": 0
+  },
+  "whitespace_issues": {
+    "countryiso3": 0,
+    "category": 0,
+    "commodity": 4555,
+    "unit": 0,
+    "pricetype": 0,
+    "priceflag": 0,
+    "currency": 0
+  },
+  "yearly_summary": [
+    {
+      "_year": 2015,
+      "rows": 131417,
+      "countries": 93,
+      "markets": 1439,
+      "commodities": 389,
+      "months": 12
+    },
+    {
+      "_year": 2016,
+      "rows": 149775,
+      "countries": 93,
+      "markets": 1656,
+      "commodities": 399,
+      "months": 12
+    },
+    {
+      "_year": 2017,
+      "rows": 164613,
+      "countries": 91,
+      "markets": 1739,
+      "commodities": 417,
+      "months": 12
+    },
+    {
+      "_year": 2018,
+      "rows": 178674,
+      "countries": 91,
+      "markets": 1657,
+      "commodities": 443,
+      "months": 12
+    },
+    {
+      "_year": 2019,
+      "rows": 210304,
+      "countries": 89,
+      "markets": 1758,
+      "commodities": 459,
+      "months": 12
+    },
+    {
+      "_year": 2020,
+      "rows": 424766,
+      "countries": 89,
+      "markets": 2711,
+      "commodities": 660,
+      "months": 12
+    },
+    {
+      "_year": 2021,
+      "rows": 494805,
+      "countries": 85,
+      "markets": 2682,
+      "commodities": 680,
+      "months": 12
+    },
+    {
+      "_year": 2022,
+      "rows": 488649,
+      "countries": 87,
+      "markets": 2748,
+      "commodities": 652,
+      "months": 12
+    },
+    {
+      "_year": 2023,
+      "rows": 484110,
+      "countries": 72,
+      "markets": 3009,
+      "commodities": 642,
+      "months": 12
+    },
+    {
+      "_year": 2024,
+      "rows": 437038,
+      "countries": 71,
+      "markets": 2885,
+      "commodities": 661,
+      "months": 12
+    },
+    {
+      "_year": 2025,
+      "rows": 419527,
+      "countries": 72,
+      "markets": 3023,
+      "commodities": 658,
+      "months": 12
+    },
+    {
+      "_year": 2026,
+      "rows": 85289,
+      "countries": 60,
+      "markets": 1730,
+      "commodities": 541,
+      "months": 6
+    }
+  ],
+  "months_2026": [
+    {
+      "_month": 1,
+      "rows": 28418,
+      "countries": 59
+    },
+    {
+      "_month": 2,
+      "rows": 25899,
+      "countries": 54
+    },
+    {
+      "_month": 3,
+      "rows": 22409,
+      "countries": 45
+    },
+    {
+      "_month": 4,
+      "rows": 5501,
+      "countries": 13
+    },
+    {
+      "_month": 5,
+      "rows": 32,
+      "countries": 1
+    },
+    {
+      "_month": 12,
+      "rows": 3030,
+      "countries": 1
+    }
+  ],
+  "distributions": {
+    "category": {
+      "cereals and tubers": 1067417,
+      "vegetables and fruits": 736810,
+      "meat, fish and eggs": 554905,
+      "pulses and nuts": 355484,
+      "non-food": 319023,
+      "miscellaneous food": 279135,
+      "oil and fats": 257488,
+      "milk and dairy": 98705
+    },
+    "pricetype": {
+      "Retail": 3448360,
+      "Wholesale": 220607
+    },
+    "priceflag": {
+      "actual": 2505975,
+      "aggregate": 1148174,
+      "actual,aggregate": 14818
+    },
+    "total_unique_units": 170,
+    "top_25_units": {
+      "KG": 2733317,
+      "L": 265821,
+      "Unit": 76474,
+      "100 KG": 57970,
+      "Head": 37157,
+      "Day": 32888,
+      "USD/LCU": 22382,
+      "10 pcs": 21928,
+      "25 KG": 18999,
+      "30 pcs": 18888,
+      "500 G": 17450,
+      "50 KG": 16922,
+      "Packet": 16303,
+      "400 G": 12957,
+      "1.1 KG": 10792,
+      "160 G": 10751,
+      "200 G": 10484,
+      "10 tablets": 10225,
+      "3.5 KG": 9716,
+      "90 KG": 8840,
+      "250 G": 8754,
+      "100 ML": 8100,
+      "1 piece": 7204,
+      "Pound": 6951,
+      "Marmite": 6857
+    }
+  },
+  "descriptive_stats": {
+    "all": {
+      "count": 3668967,
+      "price": {
+        "min": 0.01,
+        "p05": 5.0,
+        "p25": 91.0,
+        "median": 504.51,
+        "mean": 12429.369885390084,
+        "p75": 3932.675,
+        "p95": 39473.68,
+        "p99": 144616.69999999925,
+        "max": 157753283.85,
+        "std": 139765.55895048394
+      },
+      "usdprice": {
+        "min": 0.0004,
+        "p05": 0.24,
+        "p25": 0.63,
+        "median": 1.17,
+        "mean": 9.88864281343625,
+        "p75": 2.58,
+        "p95": 24.39,
+        "p99": 122.33,
+        "max": 276517.59,
+        "std": 249.87614801769524
+      }
+    },
+    "food_only": {
+      "count": 3349944,
+      "price": {
+        "min": 0.01,
+        "p05": 5.0,
+        "p25": 90.0,
+        "median": 500.0,
+        "mean": 12215.94399568769,
+        "p75": 3738.89,
+        "p95": 40000.0,
+        "p99": 140000.0,
+        "max": 19000000.0,
+        "std": 114747.15459354858
+      },
+      "usdprice": {
+        "min": 0.0004,
+        "p05": 0.25,
+        "p25": 0.63,
+        "median": 1.16,
+        "mean": 9.820527616642991,
+        "p75": 2.53,
+        "p95": 23.302500000000002,
+        "p99": 122.56,
+        "max": 53535.35,
+        "std": 212.3472485555281
+      }
+    },
+    "non_food": {
+      "count": 319023,
+      "price": {
+        "min": 0.01,
+        "p05": 5.66,
+        "p25": 100.0,
+        "median": 1000.0,
+        "mean": 14670.477199449571,
+        "p75": 5200.0,
+        "p95": 28000.0,
+        "p99": 234826.2269999998,
+        "max": 157753283.85,
+        "std": 293925.11634532467
+      },
+      "usdprice": {
+        "min": 0.002,
+        "p05": 0.15,
+        "p25": 0.63,
+        "median": 1.27,
+        "mean": 10.604723148741737,
+        "p75": 3.63,
+        "p95": 29.84,
+        "p99": 121.24,
+        "max": 276517.59,
+        "std": 494.7734034149255
+      }
+    }
+  },
+  "outliers_food_usdprice": {
+    "q1": 0.63,
+    "q3": 2.53,
+    "iqr": 1.9,
+    "upper_fence_1_5_iqr": 5.379999999999999,
+    "count_above_upper_fence": 401577,
+    "pct_above_upper_fence": 12.0041,
+    "sample_above_100_usd": [
+      {
+        "countryiso3": "BOL",
+        "date": "2015-01-15",
+        "commodity": "Quinoa",
+        "unit": "46 KG",
+        "currency": "BOB",
+        "price": 1002.63,
+        "usdprice": 146.16
+      },
+      {
+        "countryiso3": "BOL",
+        "date": "2015-01-15",
+        "commodity": "Quinoa",
+        "unit": "46 KG",
+        "currency": "BOB",
+        "price": 1567.11,
+        "usdprice": 228.44
+      },
+      {
+        "countryiso3": "BOL",
+        "date": "2015-02-15",
+        "commodity": "Quinoa",
+        "unit": "46 KG",
+        "currency": "BOB",
+        "price": 1143.18,
+        "usdprice": 166.89
+      },
+      {
+        "countryiso3": "BOL",
+        "date": "2015-02-15",
+        "commodity": "Quinoa",
+        "unit": "46 KG",
+        "currency": "BOB",
+        "price": 1643.18,
+        "usdprice": 239.88
+      },
+      {
+        "countryiso3": "BOL",
+        "date": "2015-03-15",
+        "commodity": "Quinoa",
+        "unit": "46 KG",
+        "currency": "BOB",
+        "price": 894.23,
+        "usdprice": 130.35
+      },
+      {
+        "countryiso3": "BOL",
+        "date": "2015-03-15",
+        "commodity": "Quinoa",
+        "unit": "46 KG",
+        "currency": "BOB",
+        "price": 1628.85,
+        "usdprice": 237.44
+      },
+      {
+        "countryiso3": "BOL",
+        "date": "2015-03-15",
+        "commodity": "Quinoa",
+        "unit": "46 KG",
+        "currency": "BOB",
+        "price": 1747.06,
+        "usdprice": 254.67
+      },
+      {
+        "countryiso3": "BOL",
+        "date": "2015-04-15",
+        "commodity": "Quinoa",
+        "unit": "46 KG",
+        "currency": "BOB",
+        "price": 705.38,
+        "usdprice": 102.83
+      },
+      {
+        "countryiso3": "BOL",
+        "date": "2015-04-15",
+        "commodity": "Quinoa",
+        "unit": "46 KG",
+        "currency": "BOB",
+        "price": 1600.0,
+        "usdprice": 233.24
+      },
+      {
+        "countryiso3": "BOL",
+        "date": "2015-04-15",
+        "commodity": "Quinoa",
+        "unit": "46 KG",
+        "currency": "BOB",
+        "price": 1600.0,
+        "usdprice": 233.24
+      },
+      {
+        "countryiso3": "BOL",
+        "date": "2015-05-15",
+        "commodity": "Quinoa",
+        "unit": "46 KG",
+        "currency": "BOB",
+        "price": 1583.54,
+        "usdprice": 231.17
+      },
+      {
+        "countryiso3": "BOL",
+        "date": "2015-06-15",
+        "commodity": "Quinoa",
+        "unit": "46 KG",
+        "currency": "BOB",
+        "price": 1058.33,
+        "usdprice": 154.73
+      },
+      {
+        "countryiso3": "BOL",
+        "date": "2015-06-15",
+        "commodity": "Quinoa",
+        "unit": "46 KG",
+        "currency": "BOB",
+        "price": 1189.62,
+        "usdprice": 173.92
+      },
+      {
+        "countryiso3": "BOL",
+        "date": "2015-07-15",
+        "commodity": "Quinoa",
+        "unit": "46 KG",
+        "currency": "BOB",
+        "price": 848.61,
+        "usdprice": 124.07
+      },
+      {
+        "countryiso3": "BOL",
+        "date": "2015-08-15",
+        "commodity": "Quinoa",
+        "unit": "46 KG",
+        "currency": "BOB",
+        "price": 709.0,
+        "usdprice": 103.65
+      }
+    ]
+  }
+}

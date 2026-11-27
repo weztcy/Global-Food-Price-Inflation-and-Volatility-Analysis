@@ -1,0 +1,32 @@
+{
+  "raw_rows": 3668967,
+  "cleaned_rows": 3668967,
+  "exact_dups_removed_after_trim": 0,
+  "trimmed_whitespace": {
+    "countryiso3": 0,
+    "admin1": 0,
+    "admin2": 0,
+    "market": 0,
+    "category": 0,
+    "commodity": 4555,
+    "unit": 0,
+    "priceflag": 0,
+    "pricetype": 0,
+    "currency": 0
+  },
+  "national_aggregate_rows_filled_admin": 15538,
+  "missing_usdprice_rows_retained_flagged": 5415,
+  "dec_2026_anomaly_rows_flagged": 3030,
+  "food_rows": 3349944,
+  "non_food_rows": 319023,
+  "unit_standardized_food_rows": 3167762,
+  "unit_standardized_food_pct": 94.56,
+  "panel_rows": 216310,
+  "panel_with_yoy_local": 171797,
+  "panel_with_yoy_usd": 170927,
+  "panel_with_mom_log_ret": 206303,
+  "outputs": {
+    "cleaned_parquet": "dataset\\wfp_food_prices_cleaned.parquet",
+    "panel_parquet": "dataset\\wfp_series_monthly_panel.parquet"
+  }
+}
