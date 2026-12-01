@@ -34,10 +34,10 @@ The primary data originates from twelve annual CSV partitions of the World Food 
 | Dataset | Source | Period | Rows | Columns | Format |
 |---|---|---|---:|---:|---|
 | `wfp_food_prices_global_2015.csv` – `2026.csv` | World Food Programme (WFP) | 2015–2026 | 3,668,967 | 17 | CSV |
-| `wfp_food_prices_cleaned.parquet` | `script/02_clean_and_transform.py` | 2015–2026 | 3,668,967 | 28 | Parquet |
-| `wfp_series_monthly_panel.parquet` | `script/02_clean_and_transform.py` | 2015–2026 | 216,310 | 26 | Parquet |
-| `analytics_summary.json` & `dashboard_data.json` | `script/03_eda_and_analysis.py` | 2015–2026 | 96 countries | Nested JSON | JSON |
-| `profiling_report.json` & `cleaning_transformation_audit.json` | `script/01_data_profiling.py` / `02` | 2015–2026 | Audit metadata | Nested JSON | JSON |
+| `wfp_food_prices_cleaned.parquet` | `scripts/02_clean_and_transform.py` | 2015–2026 | 3,668,967 | 28 | Parquet |
+| `wfp_series_monthly_panel.parquet` | `scripts/02_clean_and_transform.py` | 2015–2026 | 216,310 | 26 | Parquet |
+| `analytics_summary.json` & `dashboard_data.json` | `scripts/03_eda_and_analysis.py` | 2015–2026 | 96 countries | Nested JSON | JSON |
+| `profiling_report.json` & `cleaning_transformation_audit.json` | `scripts/01_data_profiling.py` / `02` | 2015–2026 | Audit metadata | Nested JSON | JSON |
 
 ## Tech Stack
 
@@ -53,7 +53,7 @@ The primary data originates from twelve annual CSV partitions of the World Food 
 
 ## Analytical Workflow
 
-The project executes the standard ten-stage Data Analytics lifecycle, with each stage documented in `reports/` and backed by reproducible outputs in `script/` and `dataset/`.
+The project executes the standard ten-stage Data Analytics lifecycle, with each stage documented in `reports/` and backed by reproducible outputs in `scripts/` and `dataset/`.
 
 | No. | Workflow | Status | Documentation |
 |---:|---|---|---|
@@ -70,7 +70,7 @@ The project executes the standard ten-stage Data Analytics lifecycle, with each 
 
 ## Data Cleaning
 
-Automated quality checks via `script/01_data_profiling.py` confirmed zero exact or composite-key duplicates, zero invalid dates, zero non-positive prices, and zero out-of-bounds coordinates across all 3,668,967 raw records. Rather than destructively dropping edge cases, `script/02_clean_and_transform.py` preserves 100% of rows while applying explicit boolean quality flags and text normalization.
+Automated quality checks via `scripts/01_data_profiling.py` confirmed zero exact or composite-key duplicates, zero invalid dates, zero non-positive prices, and zero out-of-bounds coordinates across all 3,668,967 raw records. Rather than destructively dropping edge cases, `scripts/02_clean_and_transform.py` preserves 100% of rows while applying explicit boolean quality flags and text normalization.
 
 | Issue Detected | Affected Rows | Cleaning Action | Outcome |
 |---|---:|---|---|
@@ -87,7 +87,7 @@ Automated quality checks via `script/01_data_profiling.py` confirmed zero exact 
 
 ## Data Transformation & Preparation
 
-To eliminate market-composition bias and package-size distortion, `script/02_clean_and_transform.py` standardizes metric units and aggregates raw market quotes into a homogeneous monthly panel (`dataset/wfp_series_monthly_panel.parquet`) of 216,310 observations, yielding 171,797 valid local YoY, 170,927 valid USD YoY, and 206,303 consecutive Month-over-Month (MoM) log-return records.
+To eliminate market-composition bias and package-size distortion, `scripts/02_clean_and_transform.py` standardizes metric units and aggregates raw market quotes into a homogeneous monthly panel (`dataset/wfp_series_monthly_panel.parquet`) of 216,310 observations, yielding 171,797 valid local YoY, 170,927 valid USD YoY, and 206,303 consecutive Month-over-Month (MoM) log-return records.
 
 | Transformation Step | Scope / Coverage | Methodology | Output Variable / Artifact |
 |---|---|---|---|
@@ -103,7 +103,7 @@ To eliminate market-composition bias and package-size distortion, `script/02_cle
 
 ## Statistical Analysis
 
-Because hyperinflation episodes create severe right-skewness (`ZWE` peaking at `905.94%`, `SSD` at `396.72%`, `LBN` at `359.27%`), `script/03_eda_and_analysis.py` pairs non-parametric medians and interquartile ranges with formal distribution-free hypothesis tests and rank correlations.
+Because hyperinflation episodes create severe right-skewness (`ZWE` peaking at `905.94%`, `SSD` at `396.72%`, `LBN` at `359.27%`), `scripts/03_eda_and_analysis.py` pairs non-parametric medians and interquartile ranges with formal distribution-free hypothesis tests and rank correlations.
 
 | Analytical Test / Relationship | Sample / Scope | Statistic | p-value | Outcome |
 |---|---|---:|---:|---|
@@ -116,7 +116,7 @@ Because hyperinflation episodes create severe right-skewness (`ZWE` peaking at `
 | Spearman Rank (`Food Local YoY` vs. `Fuel Local YoY`) | $n = 3,047$ country-months | $\rho = 0.4847$ | $2.53 \times 10^{-179}$ | Moderate-strong energy association (winsorized Pearson $r = 0.6872$) |
 
 ```python
-# Excerpt from script/03_eda_and_analysis.py — Non-parametric regime & macro association tests
+# Excerpt from scripts/03_eda_and_analysis.py — Non-parametric regime & macro association tests
 groups_yoy_loc = [
     yoy_food[yoy_food["period_regime"] == reg]["yoy_local_pct"].dropna().values
     for reg in REGIME_ORDER
@@ -148,7 +148,7 @@ Key raw schema attributes and engineered panel metrics used across the analytica
 
 ## Data Pipeline & ETL
 
-The analytical workflow separates immutable raw CSV ingestion from Parquet feature engineering, statistical aggregation, and REST API serving so that all downstream metrics remain deterministic and auditable via `script/test_analytics.py`.
+The analytical workflow separates immutable raw CSV ingestion from Parquet feature engineering, statistical aggregation, and REST API serving so that all downstream metrics remain deterministic and auditable via `scripts/test_analytics.py`.
 
 ```mermaid
 flowchart LR
@@ -162,10 +162,10 @@ flowchart LR
     G --> I["FastAPI /api/dashboard -> Next.js UI & PNG Exports"]
 ```
 
-1. **Profile Raw Partitions:** `script/01_data_profiling.py` scans all 12 CSVs and emits `dataset/profiling_report.json`.
-2. **Clean & Standardize:** `script/02_clean_and_transform.py` normalizes strings, flags anomalies, standardizes units, and writes cleaned and monthly panel Parquet files plus `dataset/cleaning_transformation_audit.json`.
-3. **Analyze & Aggregate:** `script/03_eda_and_analysis.py` computes regime KPIs, Q1 matched pairs, correlations, hypothesis tests, and exports `dataset/analytics_summary.json` and `dataset/dashboard_data.json`.
-4. **Verify & Serve:** `script/test_analytics.py` reconciles row and category totals before `dashboard/python/backend/main.py` serves filtered payloads to `DashboardApp.tsx`.
+1. **Profile Raw Partitions:** `scripts/01_data_profiling.py` scans all 12 CSVs and emits `dataset/profiling_report.json`.
+2. **Clean & Standardize:** `scripts/02_clean_and_transform.py` normalizes strings, flags anomalies, standardizes units, and writes cleaned and monthly panel Parquet files plus `dataset/cleaning_transformation_audit.json`.
+3. **Analyze & Aggregate:** `scripts/03_eda_and_analysis.py` computes regime KPIs, Q1 matched pairs, correlations, hypothesis tests, and exports `dataset/analytics_summary.json` and `dataset/dashboard_data.json`.
+4. **Verify & Serve:** `scripts/test_analytics.py` reconciles row and category totals before `dashboard/python/backend/main.py` serves filtered payloads to `DashboardApp.tsx`.
 
 ## Dashboard
 
@@ -324,19 +324,19 @@ An executive 15-slide presentation summarizing the business problem, data qualit
 
 ## Reproducibility & Execution
 
-All analytical metrics, Parquet datasets, JSON summaries, automated reconciliation tests, and the interactive dashboard can be reproduced locally from the repository root (`script/` and `dashboard/python/`). Note that raw 2020–2025 CSV files (>50 MB) are excluded from Git via `.gitignore`; place the complete 12 WFP annual CSVs in `dataset/` to re-run stages `01` and `02` from scratch, or run `03_eda_and_analysis.py`, `test_analytics.py`, and the dashboard directly against the included Parquet and JSON artifacts.
+All analytical metrics, Parquet datasets, JSON summaries, automated reconciliation tests, and the interactive dashboard can be reproduced locally from the repository root (`scripts/` and `dashboard/python/`). Note that raw 2020–2025 CSV files (>50 MB) are excluded from Git via `.gitignore`; place the complete 12 WFP annual CSVs in `dataset/` to re-run stages `01` and `02` from scratch, or run `03_eda_and_analysis.py`, `test_analytics.py`, and the dashboard directly against the included Parquet and JSON artifacts.
 
 1. **Install Python Analytical & API Dependencies:**
    ```bash
-   pip install -r script/requirements.txt
+   pip install -r scripts/requirements.txt
    pip install fastapi uvicorn pydantic
    ```
 2. **Execute the Analytical Pipeline & Reconciliation Tests:**
    ```bash
-   python script/01_data_profiling.py
-   python script/02_clean_and_transform.py
-   python script/03_eda_and_analysis.py
-   python script/test_analytics.py
+   python scripts/01_data_profiling.py
+   python scripts/02_clean_and_transform.py
+   python scripts/03_eda_and_analysis.py
+   python scripts/test_analytics.py
    ```
 3. **Launch the FastAPI Analytical Backend:**
    ```bash
@@ -356,7 +356,7 @@ Contributions to extend regional coverage, refine unit conversion mappings, or a
 1. Fork the repository.
 2. Create a branch for the change.
 3. Make the changes.
-4. Validate or test the changes when applicable (`python script/test_analytics.py`).
+4. Validate or test the changes when applicable (`python scripts/test_analytics.py`).
 5. Commit and push the branch.
 6. Open a pull request with a clear explanation.
 
